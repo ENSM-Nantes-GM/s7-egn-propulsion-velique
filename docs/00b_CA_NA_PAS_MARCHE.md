@@ -3,7 +3,7 @@
 ## WSL, Ubuntu, droits, Windows trop ancien
 
 Ce sont les pannes de l'étape ① du pré-vol : elles sont décrites, avec leurs remèdes, dans le dépannage du cours S5,
-`docs/00b_CA_NA_PAS_MARCHE.md` du dépôt <https://github.com/ChrisVhk/Informatique-Appliquee-S5> (virtualisation
+`docs/00b_CA_NA_PAS_MARCHE.md` du dépôt <https://github.com/ENSM-Nantes-GM/s5-renf-info-outils-ingenieur> (virtualisation
 désactivée dans le BIOS, pas de droits administrateur, Windows trop ancien, `[ MANQUE ]` de la vérification S5).
 
 ## Pannes propres à CN-AeroModels

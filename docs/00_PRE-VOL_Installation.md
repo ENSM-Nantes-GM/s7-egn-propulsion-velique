@@ -13,9 +13,9 @@ PowerShell, sauf l'étape ① ; la visualisation se fait dans **ParaView pour Wi
 WSL est un Linux (Ubuntu) qui tourne à l'intérieur de Windows. Il s'installe par le script du cours d'informatique
 appliquée S5, dans son dépôt public :
 
-- dépôt : <https://github.com/ChrisVhk/Informatique-Appliquee-S5> ;
-- guide pas à pas : [`docs/00_PRE-VOL_Installation.md`](https://github.com/ChrisVhk/Informatique-Appliquee-S5/blob/main/docs/00_PRE-VOL_Installation.md) du dépôt S5 ;
-- script : [`scripts/installer_poste.ps1`](https://github.com/ChrisVhk/Informatique-Appliquee-S5/blob/main/scripts/installer_poste.ps1) du dépôt S5.
+- dépôt : <https://github.com/ENSM-Nantes-GM/s5-renf-info-outils-ingenieur> ;
+- guide pas à pas : [`docs/00_PRE-VOL_Installation.md`](https://github.com/ENSM-Nantes-GM/s5-renf-info-outils-ingenieur/blob/main/docs/00_PRE-VOL_Installation.md) du dépôt S5 ;
+- script : [`scripts/installer_poste.ps1`](https://github.com/ENSM-Nantes-GM/s5-renf-info-outils-ingenieur/blob/main/scripts/installer_poste.ps1) du dépôt S5.
 
 **Ce que vous lancez.** Téléchargez `installer_poste.ps1` depuis le dépôt S5, puis, dans **PowerShell** (si possible en
 administrateur la première fois), dans le dossier du fichier :
@@ -37,7 +37,7 @@ Dans le **terminal Ubuntu** :
 
 ```bash
 cd ~
-git clone https://github.com/ChrisVhk/TD-Propulsion-Velique.git
+git clone https://github.com/ENSM-Nantes-GM/s7-egn-propulsion-velique.git TD-Propulsion-Velique
 cd TD-Propulsion-Velique
 ```
 

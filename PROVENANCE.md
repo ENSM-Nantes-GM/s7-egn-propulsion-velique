@@ -41,5 +41,5 @@ sont distribués sur Vega.
 
 Les `voir_sans-paraview.py` des dossiers de manipulation (TD 1, TD 2, TD 3 ; ENSM) appellent ParaView (Kitware, <https://www.paraview.org>, licence BSD, non
 redistribué) par son interpréteur `pvpython`. `scripts/verifie_mon_install.py` reprend la forme du script du même nom du dépôt public
-<https://github.com/ChrisVhk/Informatique-Appliquee-S5> (ENSM) ; `TD1_aerodynamique/manip4_table-de-profil/tracer_table.py` lit le format de table de
+<https://github.com/ENSM-Nantes-GM/s5-renf-info-outils-ingenieur> (ENSM) ; `TD1_aerodynamique/manip4_table-de-profil/tracer_table.py` lit le format de table de
 profil de CN-AeroModels. Code sous Apache 2.0 (`LICENSE`), textes sous CC BY 4.0 (`LICENSE-docs`).

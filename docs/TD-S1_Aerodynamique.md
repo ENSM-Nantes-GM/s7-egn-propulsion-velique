@@ -4,7 +4,7 @@
 
 **EGN-S7 Propulsion assistée par le vent · séance de TD S1 · durée 2 h.** Prérequis : le cours du matin (deck S03 sur Vega,
 diapos 5 à 22 : vent apparent, profil 2D, passage à l'aile 3D). Cette fiche est aussi dans le
-dépôt public du TD, `docs/TD-S1_Aerodynamique.md` : <https://github.com/ChrisVhk/TD-Propulsion-Velique>.
+dépôt public du TD, `docs/TD-S1_Aerodynamique.md` : <https://github.com/ENSM-Nantes-GM/s7-egn-propulsion-velique>.
 
 Les exercices sont tirés de la banque d'exercices d'EGN-S7 (A01 à A04). Chaque exercice porte son **niveau** :
 **niveau 1**, application directe d'une définition ou d'une formule ; **niveau 2**, enchaînement de plusieurs étapes
@@ -97,7 +97,7 @@ Suivez `docs/00_PRE-VOL_Installation.md` du dépôt du TD. En résumé :
 
    ```bash
    cd ~
-   git clone https://github.com/ChrisVhk/TD-Propulsion-Velique.git
+   git clone https://github.com/ENSM-Nantes-GM/s7-egn-propulsion-velique.git TD-Propulsion-Velique
    cd TD-Propulsion-Velique
    ```
 
